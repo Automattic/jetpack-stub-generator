@@ -28,7 +28,7 @@ use Throwable;
  */
 class Application extends SingleCommandApplication {
 
-	const VERSION = '2.2.1';
+	const VERSION = '2.2.2-alpha';
 
 	/**
 	 * Exit code to use.
